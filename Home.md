@@ -30,10 +30,12 @@ The definition of done for this process means that:
 * Tickets remain open and assigned to a developer after work has been completed. These tickets can remain open for weeks if not months. In most cases remain open far after when any additional developer work is needed
 * If regressions occur, the original developer remains assigned and the ticket is reopened. It is unclear to the team, what can worked as tickets are assigned.
 * The blocked / waiting is a catch all phase when work cannot be done at this time. Issues that are created during the "integration" testing phase, 
-* Once a ticket is merged into main, any testing done on that feature is not testing only that feature; it is being tested with other commits, so any issues that are encountered cannot accurately be done on the same ticket.
+* Once a ticket is merged into main, any testing done on that feature is not testing only that feature; it is being tested with other ticket commits, so any issues that are encountered cannot accurately be done on the same ticket (applies to anything introduced into main).
 * Violation of INVEST - Independent: A ticket that drives development, testing, and assuring prod deployment is not independent, since there should be a separate ticket for each task.
 * Violation of INVEST - Estimable: Any estimation that is done for this ticket is done for only the implementation of the ticket, and the testing and any subsequent issue rework is not part of that estimation.  That part is, in fact, nearly impossible to estimate.
 * Violation of INVEST - Small: While the actual work of the ticket may very well be small, adding anything and everything else that the ticket will require to assure that it is deployed is fairly monumental in comparison.
 * This ticket workflow serves as a funnel for testing, when it should be configured to ensure _maximum feature delivery_.
 * In scrum, you only receive points for completed stories.  Since you never work a ticket and deploy your software to prod in the same iteration, this workflow would mean that the team would only receive points during the iteration when the software was actually deployed.  I.e., nobody ever handles tickets this way.
-* 
+* Corruption of insight - Issues and bugs should be worked against a bug ticket, not against an implementation ticket.  After all, how could a new implementation have a bug?
+* Corruption of insight - No indication of how long implementation takes vs any of the follow-on stages since everything is lumped into a single ticket
+* Corruption of insight - Ticket has a single assignee for entire duration, but that team member is not actively working the ticket for the entirety of its life-cycle; even if this is to be viewed as the responsible party, it is not true that the developer is responsible for the test phase.
