@@ -35,3 +35,5 @@ The definition of done for this process means that:
 * Violation of INVEST - Estimable: Any estimation that is done for this ticket is done for only the implementation of the ticket, and the testing and any subsequent issue rework is not part of that estimation.  That part is, in fact, nearly impossible to estimate.
 * Violation of INVEST - Small: While the actual work of the ticket may very well be small, adding anything and everything else that the ticket will require to assure that it is deployed is fairly monumental in comparison.
 * This ticket workflow serves as a funnel for testing, when it should be configured to ensure _maximum feature delivery_.
+* In scrum, you only receive points for completed stories.  Since you never work a ticket and deploy your software to prod in the same iteration, this workflow would mean that the team would only receive points during the iteration when the software was actually deployed.  I.e., nobody ever handles tickets this way.
+* 
