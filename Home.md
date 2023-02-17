@@ -31,6 +31,6 @@ The definition of done for this process means that:
 * If regressions occur, the original developer remains assigned and the ticket is reopened. It is unclear to the team, what can worked as tickets are assigned.
 * The blocked / waiting is a catch all phase when work cannot be done at this time. Issues that are created during the "integration" testing phase, 
 * Once a ticket is merged into main, any testing done on that feature is not testing only that feature; it is being tested with other commits, so any issues that are encountered cannot accurately be done on the same ticket.
-* Violation of INVEST - Independent: Having a ticket persist from inception through "prod" deployment violates the INVEST principle of the intended independent nature of a ticket.
+* Violation of INVEST - Independent: A ticket that drives development, testing, and assuring prod deployment is not independent, since there should be a separate ticket for each task.
 * Violation of INVEST - Estimable: Any estimation that is done for this ticket is done for only the implementation of the ticket, and the testing and any subsequent issue rework is not part of that estimation.  That part is, in fact, nearly impossible to estimate.
 * Violation of INVEST - Small: While the actual work of the ticket may very well be small, adding anything and everything else that the ticket will require to assure that it is deployed is fairly monumental in comparison.
