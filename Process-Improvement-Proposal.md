@@ -71,4 +71,5 @@ Gitlab tickets have a very simple life-cycle.  The states are:
 ### Developers sign up for work, rather than being assigned
 When the Jira backlog is prioritized, it implies prioritization of the Gitlab backlog.  Therefore, any change in Jira prioritization necessitates a corresponding Gitlab backlog prioritization.  Any Gitlab ticket with a state of "Not Started" will not have an assignee, even if it (optionally) carries over the Jira user story POC.  When a developer chooses a highest-priority ticket, they assign it to themselves, and they move it to "In Progress", and work commences.
 
-## What else?
+### Gitlab ticket completion and the facilitation of release testing
+Progressing through a Gitlab ticket should include updates to the corresponding user story in Jira that specify how to test the feature that you are implementing.  As the developer, you know how the implementation works, and you are the best person to prescribe the preconditions, stimulus, and expected results for the test personnel to accurately assess the new feature.
