@@ -6,4 +6,4 @@ Below, you will find links to aspects of our current SDP.  These links provide a
 
 [Current Process Status Reporting Issues](Current-Software-Development-Process-Status-Reporting-Issues)
 
-[Process Improvement Proposal](Process-Improvement-Goals)
+[Process Improvement Proposal](Process-Improvement-Proposal)
