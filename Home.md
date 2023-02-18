@@ -1,4 +1,9 @@
 Welcome to the shits-and-giggles wiki!
+
+[Current Process Description](link_page#link_section)
+[Current Process Ticket Workflow Issues](link_page#link_section)
+[Current Process Status Reporting Issues](link_page#link_section)
+
 # Current Process
 
 The current process has the following statuses for feature and bug work:
