@@ -31,6 +31,17 @@ The user story format of "who, what, why", by itself, does not convey enough inf
 > 
 > Access to the aforementioned items include REST and JMS command endpoints.
 
+### User Story Acceptance Criteria
+Good user stories are accurate and _testable_.  Adding good acceptance criteria significantly enhances the accuracy and testability of a user story.  Writing acceptance criteria is simple, but its constituent components are crucial:
+
+| Acceptance Criteria Component |                                       Purpose                                      |
+| ----------------------------- | ---------------------------------------------------------------------------------- |
+| Given / Precondition          | The application state or condition necessary to use or test the feature.           |
+| When / Stimulus               | The way to invoke the feature to use (or test) the feature.                        |
+| Then / Postcondition / Result | The result to expect after applying the prescribed stimulus.                       |
+
+Acceptance criteria can be provided before any work is started, and even before any implementation tasks are written in Gitlab.  These initial acceptance criteria are helpful in the writing of accurate implementation tickets.  To facilitate release testing, developers can add acceptance criteria to user stories to help test personnel to properly test the feature.
+
 ### User Story for Transparency
 At any time, any interested party can view a user story and understand its disposition.  A user story, at any point in its life-cycle, will have one of the following statuses:
 | State               | Description                                                                                                 |
@@ -72,4 +83,4 @@ Gitlab tickets have a very simple life-cycle.  The states are:
 When the Jira backlog is prioritized, it implies prioritization of the Gitlab backlog.  Therefore, any change in Jira prioritization necessitates a corresponding Gitlab backlog prioritization.  Any Gitlab ticket with a state of "Not Started" will not have an assignee, even if it (optionally) carries over the Jira user story POC.  When a developer chooses a highest-priority ticket, they assign it to themselves, and they move it to "In Progress", and work commences.
 
 ### Gitlab ticket completion and the facilitation of release testing
-Progressing through a Gitlab ticket should include updates to the corresponding user story in Jira that specify how to test the feature that you are implementing.  As the developer, you know how the implementation works, and you are the best person to prescribe the preconditions, stimulus, and expected results for the test personnel to accurately assess the new feature.
+Progressing through a Gitlab ticket should include updates to the corresponding user story in Jira that specify how to test the feature that you are implementing.  As the developer, you know how the implementation works, and you are the best person to prescribe the preconditions, stimulus, and expected results for the test personnel to accurately assess the new feature.  Add acceptance criteria to the user story, if applicable, along with unambiguous testing instructions in its proper field in the Jira user story.
