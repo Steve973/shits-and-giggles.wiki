@@ -1,6 +1,6 @@
 # Improving on our current process
 
-When reviewing the identified [issues] with our current SDP, there are several key areas for improvement.  While improvement, within agile teams, is normally incremental, many improvements can be made that should instantly remove many of our pain points.  For this part of the discussion, we will use a practical example to illustrate how a particular requirement would be applied to an improved SDP.
+When reviewing the identified [issues](Current-Software-Development-Process-Ticket-Workflow-Issues) with our current SDP, there are several key areas for improvement.  While improvement, within agile teams, is normally incremental, many improvements can be made that should instantly remove many of our pain points.  For this part of the discussion, we will use a practical example to illustrate how a particular requirement would be applied to an improved SDP.
 
 Let's discuss these improvements in the context of a requirement to provide ontology information to services that utilize MKG data.
 
