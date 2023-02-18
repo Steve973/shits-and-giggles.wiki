@@ -1,4 +1,4 @@
-# Improving on our current process
+# Improving on our current SDP (Software Development Plan)
 
 When reviewing the identified [issues](Current-Software-Development-Process-Ticket-Workflow-Issues) with our current [SDP](Current-Software-Development-Process-Description), there are several key areas for improvement.  While improvement, within agile teams, is normally incremental, many improvements can be made that should instantly remove many of our pain points.  For this part of the discussion, we will use a practical example to illustrate how a particular requirement would be applied to an improved SDP.
 
