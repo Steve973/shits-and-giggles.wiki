@@ -1,4 +1,4 @@
-# Issues with current process and statuses
+# Issues with current process
 
 * Tickets remain open and assigned to a developer after work has been completed. These tickets can remain open for weeks if not months. In most cases remain open far after when any additional developer work is needed
 * If regressions occur, the original developer remains assigned and the ticket is reopened. It is unclear to the team, what can worked as tickets are assigned.
