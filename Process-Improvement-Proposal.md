@@ -48,6 +48,7 @@ At any time, any interested party can view a user story and understand its dispo
 | ------------------- | ----------------------------------------------------------------------------------------------------------- |
 | Not Started         | No team member has began any of the workable tasks that will contribute to the story's completion.  While the majority of these workable tasks are in Gitlab, and are not directly associated with the story, team members will update the story's status when work begins. |
 | In Progress         | A team member has began any of the workable tasks that will contribute to the story's completion. |
+| Blocked             | An issue prevents work to progress on this feature, and requires intervention/facilitation. |
 | Deployed To Dev     | Development work has concluded for any and all Gitlab tickets that support this feature, and the artifacts that have been produced from the main branch containing the merged code has been deployed to the team's development environment. |
 | Deployed to Int     | A release branch has been cut, containing the work from all Gitlab tickets that support this feature, and the artifacts that have been produced from the release branch containing the merged code has been deployed to the team's integration environment. |
 | Ready for Release   | The team has completed all workable tasks that contribute to the story's completion.  At this point, release-related tasks may begin (for this story) at any time. |
@@ -77,6 +78,7 @@ Gitlab tickets have a very simple life-cycle.  The states are:
 | ------------------- | ----------------------------------------------------------------------------------------------------------- |
 | Not Started         | Ticket is unassigned and has not been started by any team member. |
 | In Progress         | Ticket is assigned and work has been started by the assignee. |
+| Blocked             | An issue prevents work to progress on this ticket, and requires intervention/facilitation. |
 | Done                | Work done by this ticket has undergone the criteria that designates it as done, and the ticket branch has been merged back into its source branch. |
 
 ### Developers sign up for work, rather than being assigned
