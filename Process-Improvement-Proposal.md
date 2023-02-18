@@ -21,14 +21,14 @@ The user story format of "who, what, why", by itself, does not convey enough inf
 
 ### User Story for Transparency
 At any time, any interested party can view a user story and understand its disposition.  A user story, at any point in its life-cycle, will have one of the following statuses:
-| State             | Description                                                                                               |
-|-------------------|-----------------------------------------------------------------------------------------------------------|
-| Not Started       | No team member has began any of the workable tasks that will contribute to the story's completion.  While the majority of these workable tasks are in Gitlab, and are not directly associated with the story, team members will update the story's status when work begins. |
-| In Progress       | A team member has began any of the workable tasks that will contribute to the story's completion. |
-| In Development    | Development work has concluded for any and all Gitlab tickets that support this feature, and the artifacts that have been produced from the main branch containing the merged code has been deployed to the team's development environment. |
-| In Integration    | A release branch has been cut, containing the work from all Gitlab tickets that support this feature, and the artifacts that have been produced from the release branch containing the merged code has been deployed to the team's integration environment. |
-| Ready for Release | A story is "Ready for Release" when the team has completed all workable tasks that contribute to the story's completion.  At this point, release-related tasks may begin (for this story) at any time. |
-| Done              | A story is "Done" when all release-related tasks have been completed, and the released version is deployed. |
+| State               | Description                                                                                                 |
+| ------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Not Started         | No team member has began any of the workable tasks that will contribute to the story's completion.  While the majority of these workable tasks are in Gitlab, and are not directly associated with the story, team members will update the story's status when work begins. |
+| In Progress         | A team member has began any of the workable tasks that will contribute to the story's completion. |
+| In Development      | Development work has concluded for any and all Gitlab tickets that support this feature, and the artifacts that have been produced from the main branch containing the merged code has been deployed to the team's development environment. |
+| In Integration      | A release branch has been cut, containing the work from all Gitlab tickets that support this feature, and the artifacts that have been produced from the release branch containing the merged code has been deployed to the team's integration environment. |
+| Ready for Release   | A story is "Ready for Release" when the team has completed all workable tasks that contribute to the story's completion.  At this point, release-related tasks may begin (for this story) at any time. |
+| Done                | A story is "Done" when all release-related tasks have been completed, and the released version is deployed. |
 
 (NOTE: [@predhme]: Since I know that you want to minimize ticket states, I need to explain why I have suggested six potential states instead of the obvious three states of "Not Started", "In Progress" and "Done".  I am not sure about the value of having the states of "In Development", "In Integration", and "Ready for Release", but I thought that they might provide good insight to the customer and stakeholders.  For example, if someone sees that a story is "In Development", then they would understand that the feature represented by the story will be in the next release.)
 
@@ -43,11 +43,11 @@ User stories describe a feature, but the team needs actionable development tasks
 
 ### Simplified ticket life-cycle to facilitate transparency and *completion*
 Gitlab tickets have a very simple life-cycle.  The states are:
-| State             | Description                                                                                               |
-|-------------------|-----------------------------------------------------------------------------------------------------------|
-| Not Started       | Ticket is unassigned and has not been started by any team member. |
-| In Progress       | Ticket is assigned and work has been started by the assignee. |
-| Done              | Work done by this ticket has undergone the criteria that designates it as done, and the ticket branch has been merged back into its source branch. |
+| State               | Description                                                                                                 |
+| ------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Not Started         | Ticket is unassigned and has not been started by any team member. |
+| In Progress         | Ticket is assigned and work has been started by the assignee. |
+| Done                | Work done by this ticket has undergone the criteria that designates it as done, and the ticket branch has been merged back into its source branch. |
 
 ### Developers sign up for work, rather than being assigned
 When the Jira backlog is prioritized, it implies prioritization of the Gitlab backlog.  Therefore, any change in Jira prioritization necessitates a corresponding Gitlab backlog prioritization.  Any Gitlab ticket with a state of "Not Started" will not have an assignee, even if it (optionally) carries over the Jira user story POC.  When a developer chooses a highest-priority ticket, they assign it to themselves, and they move it to "In Progress", and work commences.
