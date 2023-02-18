@@ -4,7 +4,7 @@ When reviewing the identified [issues](Current-Software-Development-Process-Tick
 
 The one-sentence description of this ticket flow would be: Feature completion status transparency is achieved through Jira user stories, and implementation work is independently managed through Gitlab tickets.  This keeps the concern of implementing features separate from managing the deployment of features.  As long as the preconditions for work done by developers are met, and then the developers meet the preconditions for testing, and then the testers meet the preconditions for dev-ops to deploy the software, then everyone should be able to do their job independently of the jobs performed by others.  To reiterate, our primary highest-level goal for our SDP should be to keep everything as simple as possible, while ensuring that the preconditions are met for anyone's tasks or functions.  If anything in the proposed SDP does not meet a team member's preconditions, then the SDP will be modified to provide a solution to correct the deficiency with an approach that is as simple as possible.
 
-Let's discuss these improvements in the context of a requirement to provide ontology information to services that utilize MKG data.
+Let's discuss these improvements in the context of a requirement to provide ontology information to services that utilize knowledge graph data.
 
 ## User Stories in Jira
 User stories are the organizational unit that describes features.  They are entered in Jira, and they provide insight into the life-cycle of feature inception through delivery.  They are not intended to define the implementation of a feature, and they are not intended to assign developers to a feature.  They may designate a point of contact on the team, the stakeholder(s) that are interested in the feature, and as much information as appropriate.
@@ -12,7 +12,7 @@ User stories are the organizational unit that describes features.  They are ente
 Since we realize the need to track a feature from its entry into our system, indicating that we are intending to work on the feature "soon", and throughout its life-cycle, until it is deployed, these user stories allow the feature to be tracked without impeding the completion of smaller work units (e.g., implementation) that contribute to a feature's delivery.
 
 ### Requirements -> User Stories
-When we identify a requirement, it will be decomposed into features that are represented by user stories in Jira.  The user stories will use the standard format of "who, what, why".  For example, "As a CAM service that uses MKG data, I need information about the ontology, so that I know how to use the data. 
+When we identify a requirement, it will be decomposed into features that are represented by user stories in Jira.  The user stories will use the standard format of "who, what, why".  For example, "As a CAM service that uses knowledge graph data, I need information about the ontology, so that I know how to use the data. 
 
 ### User Story Descriptions
 The user story format of "who, what, why", by itself, does not convey enough information to accurately satisfy a requirement in the vast majority of cases.  The description should provide adequate information for any team member, stakeholder, or customer to understand the expectations for fulfilling the requirement.  There is a balance between being descriptive and complete, and being overly technical.  Descriptions should inform customers and stakeholders well enough to provide the confidence that the team understands the requirement well enough to deliver what they want.  They should be complete enough so that the team can decompose the description into workable tasks that will accurately complete the story.  To illustrate this in terms of our ontology example, we might have a description that looks like this:
@@ -22,7 +22,7 @@ The user story format of "who, what, why", by itself, does not convey enough inf
 > if we had a single location that contained all of the ontology information.
 > 
 > Create an ontology service that all interested services can consult and obtain the ontology information that they need to work
-> with MKG data.  This service should provide access points to the following items:
+> with knowledge graph data.  This service should provide access points to the following items:
 > - attribute predicates list
 > - relationship predicates list
 > - predicate domain and range
@@ -65,7 +65,7 @@ Gitlab tickets are small units of (usually implementation) work, and they have a
 User stories describe a feature, but the team needs actionable development tasks to implement the solution(s) that satisfy the feature.  A Jira user story is broken down into one (or more, as necessary) Gitlab tickets that describe the specifics of the implementation.  As agile best practices prescribe, all tickets should describe the smallest unit of work as possible to ensure the simplest approach and the fastest turn-around.  Unlike the current flow, these tickets begin with a branch off of the indicated source branch (default is to branch from main, unless otherwise specified) and tickets are done when it is determined that the branch is merged back into the source branch.  These tickets are not subjected to any non-development gates!  Our user story for the ontology service might be broken down into Gitlab tasks:
 |                 Title                   |                                        Purpose                                         |
 | --------------------------------------- | -------------------------------------------------------------------------------------- |
-| Create Ontology Definition              | Create a YAML definition that represents the MKG ontology.                             |
+| Create Ontology Definition              | Create a YAML definition that represents the knowledge graph ontology.                 |
 | Create Ontology Model                   | Create protobuf definitions to model the YAML definition from the previous ticket.     |
 | Create Ontology Service Skeleton        | Create a Spring Boot service with REST service methods and JMS commands that satisfy the requirements to access the ontology, but they should be placeholders, and they do not have to operate yet.  The service utilizes the protobuf definitions created in the Ontology Model ticket. |
 | Implement Retrieval of Entire Ontology  | Enhance the Ontology Service skeleton to allow the retrieval of the entire ontology corpus.  When this is complete, other tickets (for other services) could use this preliminary service and begin integration. |
