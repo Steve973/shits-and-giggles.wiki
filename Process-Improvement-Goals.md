@@ -37,4 +37,7 @@ Gitlab tickets have a very simple life-cycle.  The states are:
  - In Progress: Tickets with this state have been started by a developer
  - Done: Tickets with this state have been completed, as designated by the team, and the ticket branch has been merged back into the source
 
+### Developers sign up for work, rather than being assigned
+When the Jira backlog is prioritized, it implies prioritization of the Gitlab backlog.  Therefore, any change in Jira prioritization necessitates a corresponding Gitlab backlog prioritization.  Any Gitlab ticket with a state of "Not Started" will not have an assignee, even if it (optionally) carries over the Jira user story POC.  When a developer chooses a highest-priority ticket, they assign it to themselves, and they move it to "In Progress", and work commences.
+
 ## What else?
