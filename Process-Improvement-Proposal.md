@@ -43,7 +43,7 @@ Good user stories are accurate and _testable_.  Adding good acceptance criteria 
 Acceptance criteria can be provided before any work is started, and even before any implementation tasks are written in Gitlab.  These initial acceptance criteria are helpful in the writing of accurate implementation tickets.  To facilitate release testing, developers can add acceptance criteria to user stories to help test personnel to properly test the feature.
 
 ### User Story for Transparency
-At any time, any interested party can view a user story and understand its disposition.  A user story, at any point in its life-cycle, will have one of the following statuses:
+At any time, any interested party can view a user story and understand its disposition and progress.  A user story, at any point in its life-cycle, will have one of the following statuses:
 | State               | Description                                                                                                 |
 | ------------------- | ----------------------------------------------------------------------------------------------------------- |
 | Not Started         | No team member has began any of the workable tasks that will contribute to the story's completion.  While the majority of these workable tasks are in Gitlab, and are not directly associated with the story, team members will update the story's status when work begins. |
