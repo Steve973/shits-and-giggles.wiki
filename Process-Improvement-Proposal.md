@@ -2,6 +2,8 @@
 
 When reviewing the identified [issues](Current-Software-Development-Process-Ticket-Workflow-Issues) with our current [SDP](Current-Software-Development-Process-Description), there are several key areas for improvement.  While improvement, within agile teams, is normally incremental, many improvements can be made that should instantly remove many of our pain points.  For this part of the discussion, we will use a practical example to illustrate how a particular requirement would be applied to an improved SDP.
 
+The one-sentence description of this ticket flow would be: Feature completion status transparency is achieved through Jira user stories, and implementation work is independently managed through Gitlab tickets.  This keeps the concern of implementing features separate from managing the deployment of features.  As long as the preconditions for work done by developers are met, and then the developers meet the preconditions for testing, and then the testers meet the preconditions for dev-ops to deploy the software, then everyone should be able to do their job independently of the jobs performed by others.  To reiterate, our primary highest-level goal for our SDP should be to keep everything as simple as possible, while ensuring that the preconditions are met for anyone's tasks or functions.  If anything in the proposed SDP does not meet a team member's preconditions, then the SDP will be modified to provide a solution to correct the deficiency with an approach that is as simple as possible.
+
 Let's discuss these improvements in the context of a requirement to provide ontology information to services that utilize MKG data.
 
 ## User Stories in Jira
@@ -13,14 +15,22 @@ Since we realize the need to track a feature from its entry into our system, ind
 When we identify a requirement, it will be decomposed into features that are represented by user stories in Jira.  The user stories will use the standard format of "who, what, why".  For example, "As a CAM service that uses MKG data, I need information about the ontology, so that I know how to use the data. 
 
 ### User Story Descriptions
-The user story format of "who, what, why", by itself, does not convey enough information to accurately satisfy a requirement in the vast majority of cases.  The description should provide adequate information for any team member, stakeholder, or customer to understand the expectations for fulfilling the requirement.  There is a balance between being descriptive and complete, and being overly technical.  Descriptions should inform customers and stakeholders well enough to provide the confidence that the team understands the requirement well enough to deliver what they want.  They should be complete enough so that the team can decompose the description into workable tasks that will accurately complete the story.
+The user story format of "who, what, why", by itself, does not convey enough information to accurately satisfy a requirement in the vast majority of cases.  The description should provide adequate information for any team member, stakeholder, or customer to understand the expectations for fulfilling the requirement.  There is a balance between being descriptive and complete, and being overly technical.  Descriptions should inform customers and stakeholders well enough to provide the confidence that the team understands the requirement well enough to deliver what they want.  They should be complete enough so that the team can decompose the description into workable tasks that will accurately complete the story.  To illustrate this in terms of our ontology example, we might have a description that looks like this:
+
+
 
 ### User Story for Transparency
 At any time, any interested party can view a user story and understand its disposition.  A user story, at any point in its life-cycle, will have one of the following statuses:
- - Not Started: A story is "Not Started" if no team member has began any of the workable tasks that will contribute to the story's completion.  While the majority of these workable tasks are in Gitlab, and are not directly associated with the story, team members will update the story's status when work begins.
- - In Progress: A story is "In Progress" if a team member has began any of the workable tasks that will contribute to the story's completion.
- - Ready for Release: A story is "Ready for Release" when the team has completed all workable tasks that contribute to the story's completion.  At this point, release-related tasks may begin (for this story) at any time.  (NOTE: [@predhme] Is there any value to replacing this with the statuses: "In Development", and "In Integration"?  It is not entirely necessary, but that might be valuable insight for the customer and stakeholders.  Is this state, or a replacement to indicate dev/int deployment, valuable from a transparency and insight perspective?)
- - Done: A story is "Done" when all release-related tasks have been completed, and the released version is deployed
+| State             | Description                                                                                               |
+|-------------------|-----------------------------------------------------------------------------------------------------------|
+| Not Started       | No team member has began any of the workable tasks that will contribute to the story's completion.  While the majority of these workable tasks are in Gitlab, and are not directly associated with the story, team members will update the story's status when work begins. |
+| In Progress       | A team member has began any of the workable tasks that will contribute to the story's completion. |
+| In Development    | Development work has concluded for any and all Gitlab tickets that support this feature, and the artifacts that have been produced from the main branch containing the merged code has been deployed to the team's development environment. |
+| In Integration    | A release branch has been cut, containing the work from all Gitlab tickets that support this feature, and the artifacts that have been produced from the release branch containing the merged code has been deployed to the team's integration environment. |
+| Ready for Release | A story is "Ready for Release" when the team has completed all workable tasks that contribute to the story's completion.  At this point, release-related tasks may begin (for this story) at any time. |
+| Done              | A story is "Done" when all release-related tasks have been completed, and the released version is deployed. |
+
+(NOTE: [@predhme]: Since I know that you want to minimize ticket states, I need to explain why I have suggested six potential states instead of the obvious three states of "Not Started", "In Progress" and "Done".  I am not sure about the value of having the states of "In Development", "In Integration", and "Ready for Release", but I thought that they might provide good insight to the customer and stakeholders.  For example, if someone sees that a story is "In Development", then they would understand that the feature represented by the story will be in the next release.)
 
 ### User Story sub-tasks / technical tasks
 As indicated above, the development tasks will be separate from the user stories, and worked in Gitlab.  However, that does not prohibit a team member from adding a sub-task or technical task to the story.   Tasks may be added for administrative purposes, as long as they are not related to, assigned to, or maintained by, developers.  (NOTE: [@predhme] What do you think about this?  I can see how we might not want this, but if testing is not worked in a Gitlab ticket, it could be sub-tasked in the story, for example.)
@@ -33,9 +43,11 @@ User stories describe a feature, but the team needs actionable development tasks
 
 ### Simplified ticket life-cycle to facilitate transparency and *completion*
 Gitlab tickets have a very simple life-cycle.  The states are:
- - Not Started: Tickets with this state have not been started by any developer
- - In Progress: Tickets with this state have been started by a developer
- - Done: Tickets with this state have been completed, as designated by the team, and the ticket branch has been merged back into the source
+| State             | Description                                                                                               |
+|-------------------|-----------------------------------------------------------------------------------------------------------|
+| Not Started       | Ticket is unassigned and has not been started by any team member. |
+| In Progress       | Ticket is assigned and work has been started by the assignee. |
+| Done              | Work done by this ticket has undergone the criteria that designates it as done, and the ticket branch has been merged back into its source branch. |
 
 ### Developers sign up for work, rather than being assigned
 When the Jira backlog is prioritized, it implies prioritization of the Gitlab backlog.  Therefore, any change in Jira prioritization necessitates a corresponding Gitlab backlog prioritization.  Any Gitlab ticket with a state of "Not Started" will not have an assignee, even if it (optionally) carries over the Jira user story POC.  When a developer chooses a highest-priority ticket, they assign it to themselves, and they move it to "In Progress", and work commences.
