@@ -17,7 +17,19 @@ When we identify a requirement, it will be decomposed into features that are rep
 ### User Story Descriptions
 The user story format of "who, what, why", by itself, does not convey enough information to accurately satisfy a requirement in the vast majority of cases.  The description should provide adequate information for any team member, stakeholder, or customer to understand the expectations for fulfilling the requirement.  There is a balance between being descriptive and complete, and being overly technical.  Descriptions should inform customers and stakeholders well enough to provide the confidence that the team understands the requirement well enough to deliver what they want.  They should be complete enough so that the team can decompose the description into workable tasks that will accurately complete the story.  To illustrate this in terms of our ontology example, we might have a description that looks like this:
 
-
+> We currently maintain various pieces of ontology information for each service that needs the information.  This makes it quite
+> difficult to update the information in all places, and maintain accuracy and consistency.  These difficulties would be alleviated
+> if we had a single location that contained all of the ontology information.
+> 
+> Create an ontology service that all interested services can consult and obtain the ontology information that they need to work
+> with MKG data.  This service should provide access points to the following items:
+> - attribute predicates list
+> - relationship predicates list
+> - predicate domain and range
+> - predicates by semantic type
+> - the entire corpus of ontology information
+> 
+> Access to the aforementioned items include REST and JMS command endpoints.
 
 ### User Story for Transparency
 At any time, any interested party can view a user story and understand its disposition.  A user story, at any point in its life-cycle, will have one of the following statuses:
