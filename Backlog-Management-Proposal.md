@@ -1,8 +1,10 @@
-# Backlog Management Proposal
+# Backlog and Roadmap Management Proposal
 This is a proposal for managing the team's backlogs in Jira and in Gitlab.  We will discuss ideas about scope, content,
 and prioritization.  The important overarching ideas to keep in mind are shorter-term focus, clearly conveying what
 should be worked *next*, and clearly conveying what needs to be done.  It is important that these ideas are conveyed in
 a way that can be understood by anyone on the team, and that includes brand-new members.
+
+Note that the product roadmap must also be maintained in concert with the backlog!
 
 ## Carefully choose what to include in the backlog
 The backlog should contain items that the team expects to work on next or, at least, soon.  To put this in a perspective
@@ -19,7 +21,7 @@ capture of ideas, please consider a section of the wiki, or a spreadsheet, etc.
 In short, placing a boundary of time on the backlog tickets will help the team to maintain focus, and it will provide
 clear direction for what we are intending to accomplish now/soon.
 
-## Prioritizing and grooming the backlog
+## Prioritizing and grooming the backlog and roadmap
 Frequent customer engagement enables the team to continually groom and prioritize the backlog.  At least weekly, the
 team, or some representation of the team, meets with the customer to discuss new developments, or new information
 regarding current requirements.  Discussing things in the context of the [product roadmap](Product-Roadmap) helps us
