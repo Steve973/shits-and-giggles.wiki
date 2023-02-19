@@ -44,6 +44,7 @@ Acceptance criteria can be provided before any work is started, and even before 
 
 ### User Story for Transparency
 At any time, any interested party can view a user story and understand its disposition and progress.  A user story, at any point in its life-cycle, will have one of the following statuses:
+
 | State               | Description                                                                                                 |
 | ------------------- | ----------------------------------------------------------------------------------------------------------- |
 | Not Started         | No team member has began any of the workable tasks that will contribute to the story's completion.  While the majority of these workable tasks are in Gitlab, and are not directly associated with the story, team members will update the story's status when work begins. |
@@ -64,6 +65,7 @@ Gitlab tickets are small units of (usually implementation) work, and they have a
 
 ### Tickets become small and independent, as intended
 User stories describe a feature, but the team needs actionable development tasks to implement the solution(s) that satisfy the feature.  A Jira user story is broken down into one (or more, as necessary) Gitlab tickets that describe the specifics of the implementation.  As agile best practices prescribe, all tickets should describe the smallest unit of work as possible to ensure the simplest approach and the fastest turn-around.  Unlike the current flow, these tickets begin with a branch off of the indicated source branch (default is to branch from main, unless otherwise specified) and tickets are done when it is determined that the branch is merged back into the source branch.  These tickets are not subjected to any non-development gates!  Our user story for the ontology service might be broken down into Gitlab tasks:
+
 |                 Title                   |                                        Purpose                                         |
 | --------------------------------------- | -------------------------------------------------------------------------------------- |
 | Create Ontology Definition              | Create a YAML definition that represents the knowledge graph ontology.                 |
@@ -74,6 +76,7 @@ User stories describe a feature, but the team needs actionable development tasks
 
 ### Simplified ticket life-cycle to facilitate transparency and *completion*
 Gitlab tickets have a very simple life-cycle.  The states are:
+
 | State               | Description                                                                                                 |
 | ------------------- | ----------------------------------------------------------------------------------------------------------- |
 | Not Started         | Ticket is unassigned and has not been started by any team member. |
