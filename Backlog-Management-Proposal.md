@@ -29,6 +29,7 @@ discuss things in terms of how they fit into the overall vision.  Backlog groomi
 adjustment of the roadmap, including insertion of new items, and rearranging items as events and priority (and the
 customer) require.  This type of regular engagement with the customer will provide the information that we need to
 reflect the new priorities and information in our backlog.  Here are some actions that might be taken:
+ - Above all else, ensure that the backlogs and the roadmap agree, and are equally up-to-date!
  - Add or remove tickets to reflect the (updated) target window of our roadmap
    - Handle the Jira user story backlog
    - Ensure that the Gitlab backlog reflects these changes (as appropriate)
