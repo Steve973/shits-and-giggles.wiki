@@ -9,3 +9,5 @@ Below, you will find links to aspects of our current SDP.  These links provide a
 [Process Improvement Proposal](Process-Improvement-Proposal)
 
 [Facilitated Team Communication Proposal](Facilitated-Team-Communication)
+
+[Backlog Management Proposal](Backlog-Management-Proposal)
