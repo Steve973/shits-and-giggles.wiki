@@ -16,6 +16,7 @@ All meetings that are intended to provide communication and awareness between te
  - Coordinate, rather than implement:
    - decide high-level solutions in terms of "what", not "how", whenever possible
    - create action items to determine how to implement a solution, assigned to volunteers
+ - Plan to reconvene at a later date/time to reevaluate action items and their outcomes
 
 ## Team stand-ups (for status)
 Rather than conducting a long, weekly status meeting with everyone in attendance, it may be more helpful to have smaller
