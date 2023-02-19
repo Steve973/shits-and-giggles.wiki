@@ -43,6 +43,7 @@ solicit the assistance of the customer (and any other stakeholders) in attendanc
 
 These meetings should be conducted as follows:
  - Time-boxed: 30 minutes or less
+ - When addressing the wider team, consider what they *really* need to know
  - Emphasize accomplishments for the week:
    - Brag!  Inform everyone of noteworthy accomplishments
  - Solicit assistance:
