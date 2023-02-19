@@ -15,12 +15,12 @@ tests are performed. This should be the final check for a release, but not for a
 testing should be done earlier with the feature changes isolated (but including the latest main) to ensure that misbehavior
 can be accurately attributed to the changes made.
 
-## Problems with transparency and insight into team progress
-* Corruption of insight - Issues and bugs should be worked against a bug ticket, not against an implementation ticket.
+## Corruption of insight into team progress, and transparency
+* Issues and bugs should be worked against a bug ticket, not against an implementation ticket.
   After all, how could a new implementation have a bug?
-* Corruption of insight - No indication of how long implementation takes vs any of the follow-on stages since everything
+* No indication of how long implementation takes vs any of the follow-on stages since everything
   is lumped into a single ticket
-* Corruption of insight - Ticket has a single assignee for entire duration, but that team member is not actively working
+* Ticket has a single assignee for entire duration, but that team member is not actively working
   the ticket for the entirety of its life-cycle; even if this is to be viewed as the responsible party, it is not true that
   the developer is responsible for the test phase.
 
