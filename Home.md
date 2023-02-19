@@ -10,4 +10,6 @@ Below, you will find links to aspects of our current SDP.  These links provide a
 
 [Facilitated Team Communication Proposal](Facilitated-Team-Communication)
 
+[Product Roadmap Proposal](Product-Roadmap)
+
 [Backlog Management Proposal](Backlog-Management-Proposal)
