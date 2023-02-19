@@ -1,6 +1,9 @@
 # Issues with current process
 
 ## Problems with ticket states/phases
+* Since a ticket already implies that the work is planned and "to-do", this is redundant and only apparently serves to
+maintain items in the backlog that should be removed because they are not intended to be worked anytime in the foreseeable
+future.
 * The "Blocked/Waiting" status is overloaded. Tickets in this status are either items that cannot be worked (e.g. waiting
 for external dependency) and tickets that need to be "evaluated" by the software engineering team. 
 * Planned is our way of indicating that a ticket is ready to be worked and is scheduled to be worked before others. But
