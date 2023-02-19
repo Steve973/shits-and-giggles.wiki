@@ -1,4 +1,6 @@
-Below, you will find links to aspects of our current SDP.  These links provide a description of the current process, identification of issues and problems with the current process, and recommended strategies for making improvements with the intent to move forward in a way that facilitates everyone's work and collaboration.
+Below, you will find links to aspects of our current SDP.  These links provide a description of the current process,
+identification of issues and problems with the current process, and recommended strategies for making improvements with
+the intent to move forward in a way that facilitates everyone's work and collaboration.
 
 [Current Process Description](Current-Software-Development-Process-Description)
 
