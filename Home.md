@@ -11,7 +11,7 @@ neglected or otherwise unaddressed, please bring any concerns to the team's atte
 changes.
 
 ## Current process
-[Current Process Description](Current-Software-Development-Process-Description)
+[Current Process Description](Current-Process-Description)
 
 ## Current process issues
 [Current Process Ticket Workflow Issues](Current-Software-Development-Process-Ticket-Workflow-Issues)
