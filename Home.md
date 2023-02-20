@@ -10,12 +10,15 @@ information in these links, and provide comments and suggestions.  If the issues
 neglected or otherwise unaddressed, please bring any concerns to the team's attention, and we will make the necessary
 changes.
 
+## Current process
 [Current Process Description](Current-Software-Development-Process-Description)
 
+## Current process issues
 [Current Process Ticket Workflow Issues](Current-Software-Development-Process-Ticket-Workflow-Issues)
 
 [Current Process Status Reporting Issues](Current-Software-Development-Process-Status-Reporting-Issues)
 
+## Process improvement proposals
 [Process Improvement Proposal](Process-Improvement-Proposal)
 
 [Facilitated Team Communication Proposal](Facilitated-Team-Communication)
