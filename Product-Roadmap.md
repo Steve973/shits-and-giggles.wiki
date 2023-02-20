@@ -7,9 +7,9 @@ the competitive landscape."  You can read more [here](https://www.atlassian.com/
 ## Continually maintained!
 Do not neglect the roadmap!  The product roadmap is a *living document*, and it must be maintained and groomed along
 with the product backlog.  The roadmap and the backlog must always be updated together, and they must agree.  Ensure that
-the roadmap is updated whenever the backlog is groomed.  This high-level agreement with our customer and it keeps us all
-on the same proverbial page.  It is important that the entire team is very familiar with the roadmap's contents, and any
-changes that occur along the way.
+the roadmap is updated whenever the backlog is groomed.  This is a high-level agreement with our customer, and it keeps
+us all on the same proverbial page.  It is important that the entire team is very familiar with the roadmap's contents,
+and it is important that the team is made aware of any changes that occur to our roadmap along the way.
 
 ## Communicating the vision
 "When used in agile development, a roadmap provides crucial context for the team's everyday work," according to
