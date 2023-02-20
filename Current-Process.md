@@ -2,7 +2,7 @@
 This section contains a description of the team's current process.
 
 ## Ticket states
-The current process has the following statuses for feature and bug work:
+The current process defines the following ticket states for feature and bug work:
 
 | Ticket State      | Description                                                                                                    |
 |-------------------|----------------------------------------------------------------------------------------------------------------|
@@ -14,7 +14,20 @@ The current process has the following statuses for feature and bug work:
 | Done              | Release test complete, and feature is deployed to "prod" environment.                                          |
 
 
-# Ticket flow (and state transitions)
+# Ticket state transitions
+All possible tate transitions, along with the conditions that are required to transition from one state to another, are
+listed in the following table:
+
+| From State        | To State          | Condition                                                                                          |
+|-------------------|-------------------|----------------------------------------------------------------------------------------------------|
+| TODO / Planned    | In Progress       | Developer self-assigns ticket, creates ticket branch, and begins work.                             |
+| In Progress       | Blocked / Waiting | Blocking issue(s) encountered, awaiting resolution.                                                |
+| Blocked / Waiting | In Progress       | Issue(s) resolved, resuming work.                                                                  |
+| In Progress       | In Review         | Work finished, branch artifacts deployed to ticket branch test environment, merge request created. |
+| In Review         | In Test           | Reviewers determined that submitted work meets definition of done criteria.                        |
+| In Test           | Done              | Release testing passed, and changes are deployed to "production" environment.                      |
+
+# Ticket flow description
 In general, most tickets follow this process:
 
 1. Developer moves ticket from "TODO/Planned" to "In Progress".  Self-assigns ticket if assignee is not the developer.
