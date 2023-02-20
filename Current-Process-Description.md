@@ -1,4 +1,3 @@
-# Current Process Description
 This section contains a description of the team's current process.
 
 ## Ticket states
