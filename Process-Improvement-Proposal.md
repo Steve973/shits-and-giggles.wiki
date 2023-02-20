@@ -143,3 +143,14 @@ test the feature that you are implementing.  As the developer, you know how the 
 person to prescribe the preconditions, stimulus, and expected results for the test personnel to accurately assess the new
 feature.  Add acceptance criteria to the user story, if applicable, along with unambiguous testing instructions in its
 proper field in the Jira user story.
+
+
+# Proposed definition of done
+The definition of done for the proposed process is shortened from the current SDP to exclude steps that are required
+after the changes have been merged into the source branch:
+
+* All changes have been made.
+* All changes have been tested by automation when applicable.
+* All changes have been reviewed and approved by development team.
+* All changes have been functionally tested by development team.
+* All changes have been merged back into the source branch.
