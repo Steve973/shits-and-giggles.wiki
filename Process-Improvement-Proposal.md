@@ -144,8 +144,7 @@ person to prescribe the preconditions, stimulus, and expected results for the te
 feature.  Add acceptance criteria to the user story, if applicable, along with unambiguous testing instructions in its
 proper field in the Jira user story.
 
-
-# Proposed definition of done
+## Proposed definition of done
 The definition of done for the proposed process is shortened from the current SDP to exclude steps that are required
 after the changes have been merged into the source branch:
 
