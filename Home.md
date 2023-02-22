@@ -21,6 +21,8 @@ changes.
 ## Process improvement proposals
 [Process Improvement Proposal](Process-Improvement-Proposal)
 
+[Filing Issues Found During Testing Proposal](Filing-Testing-Issues-Proposal)
+
 [Facilitated Team Communication Proposal](Facilitated-Team-Communication)
 
 [Product Roadmap Proposal](Product-Roadmap)
