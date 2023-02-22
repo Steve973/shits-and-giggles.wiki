@@ -1,4 +1,4 @@
-# Filing Issues Found During Testing Proposal
+# Filing Issues Found During Testing / QA Proposal
 This section contains guidelines for filing issue tickets for unexpected or incorrect behavior that is found during the
 testing of our software.  Issue filing is very specific, and it should follow a uniform format, and it should serve a
 very particular purpose.  Ensuring this consistency will streamline the triage process and result in predictable action.
